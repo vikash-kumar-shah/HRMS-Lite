@@ -1,0 +1,219 @@
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  background-color: var(--background-bg);
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem;
+  background: var(--header-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 2rem;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #d0d7de;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius);
+  transition: all 0.2s;
+  font-size: 14px;
+}
+
+nav a:hover,
+nav a.active {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+
+.card {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+  border: 1px solid var(--border-color);
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  font-weight: 600;
+}
+
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 5px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  box-sizing: border-box;
+  font-size: 14px;
+  line-height: 20px;
+  background-color: var(--background-bg);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.3);
+}
+
+button {
+  cursor: pointer;
+  padding: 5px 16px;
+  border: 1px solid rgba(27, 31, 36, 0.15);
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  transition: opacity 0.2s, background-color 0.2s;
+}
+
+.btn-primary {
+  background: var(--primary-color);
+  color: white;
+  border-color: rgba(27, 31, 36, 0.15);
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+}
+
+.btn-danger {
+  background: var(--background-bg);
+  color: var(--danger-color);
+  border-color: var(--border-color);
+}
+
+.btn-danger:hover {
+  background: var(--danger-color);
+  color: white;
+  border-color: var(--danger-color);
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+th {
+  background-color: var(--background-bg);
+  color: var(--text-primary);
+  font-weight: 600;
+  border-top: 1px solid var(--border-color);
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  padding: 0 10px;
+  border-radius: 2em;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 22px;
+  border: 1px solid transparent;
+  display: inline-block;
+}
+
+.badge-present {
+  background: #dafbe1;
+  color: #1a7f37;
+  border-color: rgba(26, 127, 55, 0.4);
+}
+
+.badge-absent {
+  background: #ffebe9;
+  color: #cf222e;
+  border-color: rgba(207, 34, 46, 0.4);
+}
+
+.error-msg {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: #ffebe9;
+  border-radius: var(--border-radius);
+  border: 1px solid rgba(207, 34, 46, 0.4);
+  font-size: 14px;
+}
+
+.wide-card {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+:root {
+  --primary-color: #2da44e;
+  --primary-hover: #2c974b;
+  --secondary-color: #0969da;
+  --background-bg: #f6f8fa;
+  --card-bg: #ffffff;
+  --text-primary: #24292f;
+  --text-secondary: #57606a;
+  --border-color: #d0d7de;
+  --danger-color: #cf222e;
+  --danger-hover: #a40e26;
+  --success-color: #1a7f37;
+  --header-bg: #24292f;
+  --header-text: #ffffff;
+  --border-radius: 6px;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  --card-shadow: 0 1px 0 rgba(27, 31, 36, 0.04), 0 8px 24px rgba(140, 149, 159, 0.2);
+}
