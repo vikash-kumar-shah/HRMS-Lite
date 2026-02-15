@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'http://localhost:8000';
+const API_URL = 'https://hrms-lite-backend-sliy.onrender.com';
 
 const api = axios.create({
     baseURL: API_URL,
@@ -24,8 +24,8 @@ export const getAttendance = (employee_id, date) => {
     }
     return api.get(url);
 };
-export const markAttendance = (data) => api.post('/attendance/', data);
 
+export const markAttendance = (data) => api.post('/attendance/', data);
 
 export const getDashboardStats = () => api.get('/dashboard-stats');
 export const getEmployeeStats = () => api.get('/stats/employee-presence');
